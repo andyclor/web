@@ -568,7 +568,7 @@ function renderMasterOffers() {
   const retailAccess = document.getElementById('accesoOfertaMinorista');
   const wholesaleAccess = document.getElementById('accesoOfertaMayorista');
   if (retailAccess) retailAccess.hidden = !hasActiveOffer(offers.minorista);
-  if (wholesaleAccess) wholesaleAccess.hidden = !hasActiveOffer(offers.mayorista);
+  if (wholesaleAccess) wholesaleAccess.hidden = false;
 }
 
 document.addEventListener('DOMContentLoaded', renderMasterOffers);
