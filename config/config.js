@@ -12,14 +12,14 @@ window.ANDYCLOR_CONFIG = {
         "pesoKg": 50,
         "compraMinimaKg": 50,
         "etiquetaPrecio": "Precio por 50 kg",
-        "precio": 299000,
-        "precioKg": 5980.0,
+        "precio": 319000,
+        "precioKg": 6380.0,
         "condiciones": [
           "Compra mínima total: 50 kg combinables",
           "Entrega coordinada según zona",
           "Consultar stock y modalidad de pago"
         ],
-        "mensajeWhatsapp": "Hola ANDYCLOR. Quiero consultar Pastillas Multiacción 200 g (En cápsulas), 50 kg a $299.000. Cantidad: ____. Zona: ____."
+        "mensajeWhatsapp": "Hola ANDYCLOR. Quiero consultar Pastillas Multiacción 200 g (En cápsulas), 50 kg a $319.000. Cantidad: ____. Zona: ____."
       },
       {
         "id": "rapido_granel_50",
@@ -30,14 +30,14 @@ window.ANDYCLOR_CONFIG = {
         "pesoKg": 50,
         "compraMinimaKg": 50,
         "etiquetaPrecio": "Precio por 50 kg",
-        "precio": 279000,
-        "precioKg": 5580.0,
+        "precio": 299000,
+        "precioKg": 5980.0,
         "condiciones": [
           "Compra mínima total: 50 kg combinables",
           "Entrega coordinada según zona",
           "Consultar stock y modalidad de pago"
         ],
-        "mensajeWhatsapp": "Hola ANDYCLOR. Quiero consultar Cloro Granulado de Disolución Rápida (Dicloro), 50 kg a $279.000. Cantidad: ____. Zona: ____."
+        "mensajeWhatsapp": "Hola ANDYCLOR. Quiero consultar Cloro Granulado de Disolución Rápida (Dicloro), 50 kg a $299.000. Cantidad: ____. Zona: ____."
       },
       {
         "id": "lento_granel_50",
@@ -48,14 +48,14 @@ window.ANDYCLOR_CONFIG = {
         "pesoKg": 50,
         "compraMinimaKg": 50,
         "etiquetaPrecio": "Precio por 50 kg",
-        "precio": 299000,
-        "precioKg": 5980.0,
+        "precio": 309000,
+        "precioKg": 6180.0,
         "condiciones": [
           "Compra mínima total: 50 kg combinables",
           "Entrega coordinada según zona",
           "Consultar stock y modalidad de pago"
         ],
-        "mensajeWhatsapp": "Hola ANDYCLOR. Quiero consultar Cloro Granulado de Disolución Lenta (Tricloro), 50 kg a $299.000. Cantidad: ____. Zona: ____."
+        "mensajeWhatsapp": "Hola ANDYCLOR. Quiero consultar Cloro Granulado de Disolución Lenta (Tricloro), 50 kg a $309.000. Cantidad: ____. Zona: ____."
       },
       {
         "id": "multiaccion_granel_50",
@@ -66,14 +66,14 @@ window.ANDYCLOR_CONFIG = {
         "pesoKg": 50,
         "compraMinimaKg": 50,
         "etiquetaPrecio": "Precio por 50 kg",
-        "precio": 310000,
-        "precioKg": 6200.0,
+        "precio": 329000,
+        "precioKg": 6580.0,
         "condiciones": [
           "Compra mínima total: 50 kg combinables",
           "Entrega coordinada según zona",
           "Consultar stock y modalidad de pago"
         ],
-        "mensajeWhatsapp": "Hola ANDYCLOR. Quiero consultar Granulado Rápido Multifunción (Multiacción), 50 kg a $310.000. Cantidad: ____. Zona: ____."
+        "mensajeWhatsapp": "Hola ANDYCLOR. Quiero consultar Granulado Rápido Multifunción (Multiacción), 50 kg a $329.000. Cantidad: ____. Zona: ____."
       }
     ],
     "mayorista": []

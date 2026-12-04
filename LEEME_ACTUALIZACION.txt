@@ -2,3 +2,5 @@ ANDYCLOR — 04/12/2026
 Subir los archivos del ZIP a la raíz del repositorio.
 Precios minoristas 50 kg actualizados; mayoristas 300 y 500 kg solo cotización. Nuevo limpiafondo triangular pesado.
 Conservar ZIP anterior como respaldo.
+
+Revision 2: Pastillas $319.000; Rapido $299.000; Lento $309.000; Multiaccion $329.000 por 50 kg.
