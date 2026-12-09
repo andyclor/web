@@ -1,6 +1,1 @@
-ANDYCLOR — 04/12/2026
-Subir los archivos del ZIP a la raíz del repositorio.
-Precios minoristas 50 kg actualizados; mayoristas 300 y 500 kg solo cotización. Nuevo limpiafondo triangular pesado.
-Conservar ZIP anterior como respaldo.
-
-Revision 2: Pastillas $319.000; Rapido $299.000; Lento $309.000; Multiaccion $329.000 por 50 kg.
+Lista 09/12/2026. Minorista 50 kg y mayorista 300 kg separados. Pastillas 200 g y Multiacción: escala 500 kg desde 300 kg. Pago contra entrega únicamente. 500 kg bajo consulta. No se publican pastillas 50 g ni cloro solo.
