@@ -109,16 +109,15 @@ window.ANDYCLOR_CONFIG = {
         "pesoKg": 50,
         "compraMinimaKg": 300,
         "etiquetaPrecio": "Precio por presentación (50 o 45 kg)",
-        "precio": 279000,
-        "precioKg": 5580.0,
+        "precio": 299000,
+        "precioKg": 5980.0,
         "condiciones": [
           "Compra mínima total: 300 kg combinables",
           "Entrega coordinada según zona",
           "PAGO CONTRA ENTREGA ÚNICAMENTE"
         ],
-        "mensajeWhatsapp": "Hola ANDYCLOR. Quiero consultar la oferta mayorista de Granulado Rápido Multifunción a $279.000 por 50 kg, compra mínima 300 kg. Cantidad: ____. Zona: ____.",
-        "superOferta": true,
-        "ahorro": "Comprá 300 kg al precio de 500 kg",
+        "mensajeWhatsapp": "Hola ANDYCLOR. Quiero consultar la oferta mayorista de Granulado Rápido Multifunción a $299.000 por 50 kg, compra mínima 300 kg. Cantidad: ____. Zona: ____.",
+        "superOferta": false,
         "pesoFraccionadoKg": 45
       },
       {
