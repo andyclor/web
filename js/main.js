@@ -508,10 +508,8 @@ function buildOfferCard(offer, segment) {
           'Otros volúmenes y compras recurrentes se evalúan caso por caso',
           'Entrega propia, retiro coordinado o despacho por transporte'
         ]);
-  const message = offer.mensajeWhatsapp ||
-    (segment === 'retail'
-      ? `Hola ANDYCLOR. Quiero consultar la oferta de ${offer.producto || 'este producto'}.`
-      : `Hola ANDYCLOR. Quiero solicitar una cotización Mayorista de ${offer.producto || 'este producto'}. Cantidad estimada: ____ kg. Frecuencia: ____. Zona: ____.`);
+  const presentation = fractionatedKg > 0 ? `${weightKg} kg a granel o ${fractionatedKg} kg fraccionados` : `${weightKg} kg`;
+  const message = `Hola ANDYCLOR. Quiero consultar ${offer.producto}${offer.tecnico ? ` (${offer.tecnico})` : ''}, ${presentation} a ${formatARS(offer.precio)} por presentación. Compra mínima ${offer.compraMinimaKg} kg. Cantidad: ____. Zona: ____.`;
 
   card.innerHTML = `
     ${offer.superOferta ? '<div class="gold-super-offer">SUPER OFERTA</div>' : ''}
