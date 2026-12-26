@@ -1,3 +1,5 @@
 Lista 09/12/2026. Minorista 50 kg y mayorista 300 kg separados. Pastillas 200 g: escala 500 kg desde 300 kg. Pago contra entrega únicamente. 500 kg bajo consulta. No se publican pastillas 50 g ni cloro solo.
 
 Corrección: Multiacción mayorista $299.000 por presentación; minorista $309.000.
+
+Actualización 2026-12-26: venta mayorista y comercial. Cotización personalizada para locales y negocios por cantidades menores a 300 kg; lista promocional desde 300 kg sin cambios. Se mantienen precios al 09/12/2026, URL, calculadora y archivos de imagen. Se mejoraron títulos, descripciones y claridad del contenido para búsquedas tradicionales y con IA. Robots permite rastreo; no se alteró su política. Medición GA4: whatsapp_click con purchase_segment, purchase_scale, product_type y commercial_navigation con destino; registrar dimensiones personalizadas en GA4 si corresponde. No equivale a mensaje enviado ni a venta. Subir los 65 archivos a la raíz del repositorio.

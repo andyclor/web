@@ -133,11 +133,16 @@ function handleWhatsAppClick(event) {
   if (!link) return;
 
   decorateWhatsAppLink(link);
+  const path = window.location.pathname;
+  const segment = link.dataset.contactSegment || (link.classList.contains('calculator-whatsapp-cta') ? 'calculadora' : (/mayoristas|oferta-cloro-mayorista/.test(path) ? 'mayorista' : (/oferta-cloro-50kg/.test(path) ? 'minorista' : 'general')));
   trackSiteEvent(link.dataset.whatsappCatalog === 'true' ? 'whatsapp_catalog_click' : 'whatsapp_click', {
     event_category: 'Contacto',
     contact_method: 'WhatsApp',
     link_label: (link.textContent || 'WhatsApp').trim().slice(0, 80),
-    link_url: link.href
+    purchase_segment: segment,
+    purchase_scale: link.dataset.purchaseScale || 'sin_escala',
+    product_type: link.dataset.productType || 'sin_producto',
+    link_url: link.href.split('?')[0]
   });
 }
 
@@ -145,6 +150,14 @@ function activateWhatsappTracking() {
   if (whatsappTrackingInitialized) return;
   whatsappTrackingInitialized = true;
   document.addEventListener('click', handleWhatsAppClick, { capture: true });
+  document.addEventListener('click', event => {
+    const link = event.target instanceof Element ? event.target.closest('a[data-commercial-nav]') : null;
+    if (link) trackSiteEvent('commercial_navigation', {
+      purchase_segment: link.dataset.commercialNav,
+      purchase_scale: link.dataset.purchaseScale || 'sin_escala',
+      destination_path: new URL(link.href).pathname
+    });
+  }, { capture: true });
 }
 
 function setupWhatsappTracking() {
@@ -172,7 +185,7 @@ function setupSeoBreadcrumbs() {
     'accesorios-piletas.html': { label: 'Accesorios para Piletas' },
     'liquidos-papeles.html': { label: 'Líquidos y Papeles' },
     'calculadora.html': { label: 'Calculadora para Piletas' },
-    'mayoristas.html': { label: 'Venta Mayorista' },
+    'mayoristas.html': { label: 'Venta Mayorista y Comercial' },
     'academia.html': { label: 'Academia ANDYCLOR' },
     'como-recuperar-agua-verde-pileta.html': { label: 'Cómo Recuperar el Agua Verde', parent: ['Academia ANDYCLOR', 'academia.html'] },
     'como-mantener-agua-cristalina-pileta.html': { label: 'Cómo Mantener el Agua Cristalina', parent: ['Academia ANDYCLOR', 'academia.html'] },
@@ -530,7 +543,7 @@ function buildOfferCard(offer, segment) {
       ${conditions.map(condition => `<li>${condition}</li>`).join('')}
     </ul>
     <a class="btn primary gold-offer-action" target="_blank" rel="noopener noreferrer"
-       data-whatsapp-link="true" href="${whatsappLink(message)}">${buttonLabel}</a>
+       data-whatsapp-link="true" data-contact-segment="${segment === 'retail' ? 'minorista' : 'mayorista'}" data-purchase-scale="${offer.compraMinimaKg}" data-product-type="${offer.tipo}" href="${whatsappLink(message)}">${buttonLabel}</a>
   `;
   return card;
 }
